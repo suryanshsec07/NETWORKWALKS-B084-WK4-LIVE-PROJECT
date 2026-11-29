@@ -74,7 +74,7 @@ The patient login endpoint builds SQL queries by directly inserting unsanitized 
 
 **Successful Authentication Bypass into Patient Portal (`admin' --`):**
 
-![Patient Portal Access via SQLi](sqlivulntopdf.png)
+![Patient Portal Access via SQLi](sqlivuln.png)
 
 #### Business & Security Impact
 An attacker with no credentials can bypass the patient portal login and gain access to sensitive laboratory records and personal medical data.
